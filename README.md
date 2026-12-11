@@ -1,16 +1,13 @@
-# nabd
+# Nabd (نبض) — Assistive Mobile App Prototype
 
-A new Flutter project.
+**Nabd** is a Bachelor's graduation project prototype developed at **Al-Balqa Applied University** under the supervision of **Orange Coding School** (Orange Jordan). The mobile application aims to assist blind and visually impaired users in reading printed text through voice-guided interaction.
 
-## Getting Started
+## Tech Stack
+* **Framework:** Flutter & Dart
+* **Backend & Auth:** Firebase
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Team
+* Osama Al Subani
+* Abdallah Al-Laham
+* Mousa Mustapha
+* Jamal
